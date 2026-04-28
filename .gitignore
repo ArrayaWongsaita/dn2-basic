@@ -1,0 +1,17 @@
+app.ts
+README.md
+
+# ignore ตามนาสกุล
+# *.txt
+
+
+
+dir1/
+
+dir3/*
+!dir3/.gitkeep
+
+
+
+.env*
+!.env.example
